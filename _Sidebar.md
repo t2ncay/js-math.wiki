@@ -1,4 +1,4 @@
-> Math functions
+> # Math functions
 
 
-> Physics
+> # Physics
